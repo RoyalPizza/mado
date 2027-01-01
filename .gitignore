@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+
+# Editors
+.vs/
+.vscode/
+.cache/
+
+# Claude Code, this machine only
+.claude/settings.local.json
+.claude/worktrees/
+
+# Python
+__pycache__/

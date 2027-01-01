@@ -1,0 +1,46 @@
+# Visits every page and widget. Pictures go to obj\.
+size 1100 720 1
+move 220 110
+wait 700
+png obj/tour_controls.png
+click 220 110
+click 800 150
+move 900 130
+down
+wait 1000
+move 900 400
+up
+double 800 150
+right 800 150
+click 70 20
+move 90 130
+png obj/tour_menu.png
+key escape
+key f2
+text 花子
+png obj/tour_dialog.png
+key enter
+click 75 85
+move 500 400
+wheel -40
+right 500 400
+move 530 420
+png obj/tour_list.png
+key escape
+click 75 115
+click 500 300
+text Hello!
+key pagedown
+wheel -5
+png obj/tour_text.png
+click 75 145
+move 250 150
+down
+move 420 330
+up
+png obj/tour_layers.png
+click 75 175
+png obj/tour_drawing.png
+size 1650 1080 1.5
+png obj/tour_scaled.png
+check

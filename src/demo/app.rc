@@ -1,0 +1,6 @@
+// Windows resources: only the manifest. build.bat runs rc.exe from the project root.
+
+#include <windows.h>
+
+// No admin, Windows 10/11, per-monitor DPI.
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "src\\demo\\app.manifest"
